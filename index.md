@@ -67,3 +67,9 @@ We may update this policy from time to time. The "Last updated" date at the top 
 If you have any questions about this privacy policy, please contact us at:
 
 **kanjiwidgets@gmail.com**
+
+---
+
+## Legal
+
+- [Terms of Use](./terms)
